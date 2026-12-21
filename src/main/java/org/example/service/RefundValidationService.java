@@ -1,10 +1,11 @@
+
 package org.example.service;
 
 public class RefundValidationService {
 
     public boolean validateRefund(double paymentAmount, double refundAmount) {
 
-        if (refundAmount <= 0) {
+        if (paymentAmount <= 0 || refundAmount <= 0) {
             return false;
         }
 
@@ -15,3 +16,4 @@ public class RefundValidationService {
         return true;
     }
 }
+
